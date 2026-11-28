@@ -49,7 +49,8 @@ Find the value of VP from the graph and calculate η. Similarly, determine the i
 9. OBSERVATION
 
 Simulation Results:
-<img width="1917" height="977" alt="Screenshot 2026-11-26 183125" src="https://github.com/user-attachments/assets/378f96af-2dbe-4ce5-ba07-fae8714ed2ad" />
+<img width="1917" height="1018" alt="Screenshot 2026-11-28 093820" src="https://github.com/user-attachments/assets/f9304e0a-db08-496a-b7b5-38a7490061e9" />
+
 
 
 
@@ -58,7 +59,8 @@ For VBB = 5 V and VBB = 8 V
 VBB = 5 V		VBB = 8 V	
 VE (V)	IE (mA)	VE (V)	IE (mA)
 			
-<img width="1917" height="978" alt="Screenshot 2026-11-26 183426" src="https://github.com/user-attachments/assets/1218bf52-6d1a-4e39-b4a3-d5be2da58e08" />
+<img width="1916" height="1013" alt="Screenshot 2026-11-28 093946" src="https://github.com/user-attachments/assets/8dbef768-63b4-4f47-bff8-e3b59bc37ded" />
+
 			
 			
 			
